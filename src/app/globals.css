@@ -23,4 +23,46 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  cursor: none;
+}
+
+/* Custom animated cursor */
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #00eaff 60%, #0051ff 100%);
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  transition: transform 0.1s cubic-bezier(0.4,0,0.2,1), background 0.2s;
+  box-shadow: 0 0 16px 4px #00eaff88;
+}
+
+/* Cool rounded edges for cards and forms */
+.cool-card, .cool-form, .cool-box {
+  border-radius: 2rem !important;
+  box-shadow: 0 4px 32px 0 #0051ff22;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(8px);
+}
+
+/* Animated buttons */
+.cool-btn {
+  border-radius: 999px;
+  background: linear-gradient(90deg, #00eaff 0%, #0051ff 100%);
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 2px 16px 0 #00eaff44;
+  transition: transform 0.15s, box-shadow 0.15s, background 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.cool-btn:hover, .cool-btn:focus {
+  transform: scale(1.07) rotate(-2deg);
+  box-shadow: 0 6px 32px 0 #00eaff88;
+  background: linear-gradient(90deg, #0051ff 0%, #00eaff 100%);
 }
